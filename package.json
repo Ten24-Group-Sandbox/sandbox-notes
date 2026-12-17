@@ -1,0 +1,14 @@
+{
+  "name": "sandbox-notes",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A small notes module: the test project for Jig's second workspace.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test --experimental-strip-types test/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": { "typescript": "^5.6.2", "@types/node": "^22.10.0" }
+}
