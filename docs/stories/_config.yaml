@@ -1,0 +1,32 @@
+# story-kit configuration. Every field is optional; see the story-kit README.
+#
+# prefixes: domain directory -> story ID prefix, when the first three letters of the domain
+# (uppercased) collide or don't read well.
+prefixes: {}
+
+# actors: the names History entries may use. A plain name, or a record with a GitHub login, tracker
+# ids and a role (pm may approve specs and accept work; dev and agent may not). Agents claim as
+# <person>-claude-<task>.
+actors:
+  - sumitverma
+#  - name: jane
+#    login: jane-gh
+#    role: pm
+
+# agents: agent kinds, which must name the person whose session they are.
+agents:
+  - claude
+
+# gates: which story gates enforce. gate_authority: a spec approval or acceptance needs the named
+# human's approving review or spec:ready label on GitHub; false makes it a warning.
+gates:
+  gate_authority: true
+
+# layout: where stories, standards and tests live. The tests are node:test files under test/, run by
+# `pnpm test` (`node --test --experimental-strip-types test/*.test.ts`), as CI runs them.
+layout:
+  stories_root: docs/stories
+  standards_root: docs/standards
+  tests:
+    - adapter: node-test
+      include: ['test/**/*.test.ts']

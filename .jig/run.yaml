@@ -1,0 +1,10 @@
+# How a Jig worker installs and checks sandbox-notes, read from package.json, pnpm-lock.yaml and
+# .github/workflows/ci.yml. No services and no secrets: the tests run in memory.
+runtime:
+  node: "22"
+  package_manager: "pnpm@9.12"
+requires: [lang:ts, test:node-test]
+steps:
+  install: { run: pnpm install --frozen-lockfile, timeout: 5m }
+  # CI's checks, in CI's order: the types, then the tests.
+  verify: { run: pnpm typecheck && pnpm test, timeout: 5m }
