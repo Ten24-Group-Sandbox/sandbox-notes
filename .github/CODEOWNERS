@@ -1,22 +1,21 @@
 # Who reviews what. The last matching line wins.
 #
-# The team names below are a starting point: confirm they exist in the Ten24-Group-Sandbox
-# organisation (or replace them with the right logins) before relying on them.
+# Owners are logins: the organisation has no teams, and Jig's App can't read team members.
 
 # Routine: the notes module, its tests and its docs.
-*                                   @Ten24-Group-Sandbox/developers
+*                                   @sumitverma
 
 # Risky: a person reviews these (docs/stories/_policy.yaml marks them human-only).
 # CI, workflows and Jig's actions.
-/.github/                           @Ten24-Group-Sandbox/leads
+/.github/                           @sumitverma
 # Jig's run profile and the story system's config, policy and decision key.
-/.jig/                              @Ten24-Group-Sandbox/leads
-/docs/stories/_config.yaml          @Ten24-Group-Sandbox/leads
-/docs/stories/_policy.yaml          @Ten24-Group-Sandbox/leads
-/docs/stories/_decision-key.pub.pem @Ten24-Group-Sandbox/leads
+/.jig/                              @sumitverma
+/docs/stories/_config.yaml          @sumitverma
+/docs/stories/_policy.yaml          @sumitverma
+/docs/stories/_decision-key.pub.pem @sumitverma
 # Dependencies, the lockfile and build config (supply chain).
-/package.json                       @Ten24-Group-Sandbox/leads
-/pnpm-lock.yaml                     @Ten24-Group-Sandbox/leads
-/tsconfig.json                      @Ten24-Group-Sandbox/leads
+/package.json                       @sumitverma
+/pnpm-lock.yaml                     @sumitverma
+/tsconfig.json                      @sumitverma
 # Secrets and environment files, should any appear.
-.env*                               @Ten24-Group-Sandbox/leads
+.env*                               @sumitverma
