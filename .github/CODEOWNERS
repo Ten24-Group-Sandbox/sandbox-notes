@@ -1,0 +1,22 @@
+# Who reviews what. The last matching line wins.
+#
+# The team names below are a starting point: confirm they exist in the Ten24-Group-Sandbox
+# organisation (or replace them with the right logins) before relying on them.
+
+# Routine: the notes module, its tests and its docs.
+*                                   @Ten24-Group-Sandbox/developers
+
+# Risky: a person reviews these (docs/stories/_policy.yaml marks them human-only).
+# CI, workflows and Jig's actions.
+/.github/                           @Ten24-Group-Sandbox/leads
+# Jig's run profile and the story system's config, policy and decision key.
+/.jig/                              @Ten24-Group-Sandbox/leads
+/docs/stories/_config.yaml          @Ten24-Group-Sandbox/leads
+/docs/stories/_policy.yaml          @Ten24-Group-Sandbox/leads
+/docs/stories/_decision-key.pub.pem @Ten24-Group-Sandbox/leads
+# Dependencies, the lockfile and build config (supply chain).
+/package.json                       @Ten24-Group-Sandbox/leads
+/pnpm-lock.yaml                     @Ten24-Group-Sandbox/leads
+/tsconfig.json                      @Ten24-Group-Sandbox/leads
+# Secrets and environment files, should any appear.
+.env*                               @Ten24-Group-Sandbox/leads
