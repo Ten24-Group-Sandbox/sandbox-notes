@@ -1,0 +1,20 @@
+# Review policy (story-kit / Jig). A pull request takes the strictest level among the tiers its
+# changed paths match; a path no tier matches takes `default`.
+review:
+  default: agent-then-human
+  paths:
+    # The risky tier: CI and deploy config, Jig and story config, the decision key, dependencies and
+    # build config, secrets. This repository has no auth, schema or payment code yet; add its paths
+    # here when it does.
+    - tier: risky
+      review: human-only
+      match:
+        - '.github/**'
+        - '.jig/**'
+        - 'docs/stories/_config.yaml'
+        - 'docs/stories/_policy.yaml'
+        - 'docs/stories/_decision-key.pub.pem'
+        - 'package.json'
+        - 'pnpm-lock.yaml'
+        - 'tsconfig.json'
+        - '**/.env*'
