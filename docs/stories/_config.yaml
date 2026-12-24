@@ -8,7 +8,11 @@ prefixes: {}
 # ids and a role (pm may approve specs and accept work; dev and agent may not). Agents claim as
 # <person>-claude-<task>.
 actors:
-  - sumitverma
+  - name: sumitverma
+    role: agent
+  - name: sumit
+    login: sumitverma
+    role: pm
 #  - name: jane
 #    login: jane-gh
 #    role: pm
