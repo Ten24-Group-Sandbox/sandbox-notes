@@ -9,7 +9,7 @@ prefixes: {}
 # <person>-claude-<task>.
 actors:
   - name: sumitverma
-    role: agent
+    role: pm
   - name: sumit
     login: sumitverma
     role: pm
